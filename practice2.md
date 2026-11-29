@@ -107,3 +107,9 @@ SELECT e.name AS employee, m.name AS manager
 FROM employees AS e
 LEFT JOIN employees AS m
 ON e.manager_id = m.emp_id;
+
+
+#29 November 2026-### SQL - Day Complete ✅
+- WHERE + GROUP BY + COUNT/AVG/SUM se data filter aur total nikala.
+- JOIN + 3-Table JOIN se IT (45000) aur Sales (55000) ka total nikala, HR match nahi hua to gayab.
+- VIEW banake uspe WHERE lagana seekha. `/*` comment kholo to band karna hai.
