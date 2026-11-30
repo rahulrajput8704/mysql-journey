@@ -97,3 +97,6 @@ foreign key + union
 
 #sql day 17
 -view + join(practice)
+
+#sql day 18
+-learn concept index
