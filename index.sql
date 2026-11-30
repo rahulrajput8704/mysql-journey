@@ -1,4 +1,4 @@
-# MySQL Index - Day 1
+# MySQL Index -
 An Index is a small sorted list that helps MySQL find data faster.
 Without Index, MySQL scanned 5000 rows.
 With Index, MySQL scanned only 1250 rows.
