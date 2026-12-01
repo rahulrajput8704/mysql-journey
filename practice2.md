@@ -113,3 +113,25 @@ ON e.manager_id = m.emp_id;
 - WHERE + GROUP BY + COUNT/AVG/SUM se data filter aur total nikala.
 - JOIN + 3-Table JOIN se IT (45000) aur Sales (55000) ka total nikala, HR match nahi hua to gayab.
 - VIEW banake uspe WHERE lagana seekha. `/*` comment kholo to band karna hai.
+
+
+1 december 2026--- Practice: Index, WHERE, JOIN, VIEW
+
+-- 1. Table Create
+DROP TABLE IF EXISTS test_users_2;
+CREATE TABLE test_users_2 (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100),
+  city VARCHAR(50),
+  age INT
+);
+
+-- 2. 1 Lakh Data Insert (Without Recursive - Cross Join Method)
+INSERT INTO test_users_2 (name, city, age)
+SELECT
+  CONCAT('User', (a.n * 10000 + b.n * 1000 + c.n * 100 + d.n * 10 + e.n)),
+  ELT(1 + FLOOR(RAND() * 5), 'Delhi', 'Mumbai', 'Noida', 'Pune', 'Jaipur'),
+  18 + FLOOR(RAND() * 40)
+FROM
+  (SELECT 0 AS n UNION ALL SELECT 1 UNION ALL SELECT 2 UNION ALL SELECT 3 UNION ALL SELECT 4 UNION ALL SELECT 5 UNION ALL SELECT 6 UNION ALL SELECT 7 UNION ALL SELECT 8 UNION ALL SELECT 9) AS a,
+  (SELECT 0 AS n UNION ALL SELECT 1 UNION ALL SELECT 2 UNION ALL SELECT 3 UNION ALL SELECT
