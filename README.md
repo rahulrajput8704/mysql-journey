@@ -100,3 +100,6 @@ foreign key + union
 
 #sql day 18
 -learn concept index
+
+#sql day 19
+-practice index keyword 
