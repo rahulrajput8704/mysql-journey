@@ -103,3 +103,6 @@ foreign key + union
 
 #sql day 19
 -practice index keyword 
+
+#sql day 20
+- practice index+explain 
