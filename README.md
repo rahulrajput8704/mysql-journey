@@ -106,3 +106,6 @@ foreign key + union
 
 #sql day 20
 - practice index+explain 
+
+#sql day 21
+-Learn concept of subquiries 
