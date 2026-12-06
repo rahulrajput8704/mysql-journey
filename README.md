@@ -112,3 +112,6 @@ foreign key + union
 
 #sql day 22
 - practice join + subquiries 
+
+#sql day 23
+-Learn group by + having
