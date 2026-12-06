@@ -109,3 +109,6 @@ foreign key + union
 
 #sql day 21
 -Learn concept of subquiries 
+
+#sql day 22
+- practice join + subquiries 
