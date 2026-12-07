@@ -117,4 +117,4 @@ foreign key + union
 -Learn group by + having
 
 #sql day 24
--practice of group by + having 
+-practice of group by + having +where 
