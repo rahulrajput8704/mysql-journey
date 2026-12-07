@@ -115,3 +115,6 @@ foreign key + union
 
 #sql day 23
 -Learn group by + having
+
+#sql day 24
+-practice of group by + having 
