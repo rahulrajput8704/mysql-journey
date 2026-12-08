@@ -118,3 +118,7 @@ foreign key + union
 
 #sql day 24
 -practice of group by + having +where 
+
+#sql day 25
+- learnt new concept with rollup
+- group by + with rollup
