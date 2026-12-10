@@ -125,3 +125,7 @@ foreign key + union
 
 #sql day 26
 -learn new concept store procedure 
+
+#sql day 27
+-practice store procedure 
+- in + out
