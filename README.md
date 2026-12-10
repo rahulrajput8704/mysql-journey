@@ -122,3 +122,6 @@ foreign key + union
 #sql day 25
 - learnt new concept with rollup
 - group by + with rollup
+
+#sql day 26
+-learn new concept store procedure 
