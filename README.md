@@ -129,3 +129,7 @@ foreign key + union
 #sql day 27
 -practice store procedure 
 - in + out
+
+#sql day 28
+-practice store procedure 
+- in + out
