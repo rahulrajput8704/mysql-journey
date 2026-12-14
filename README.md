@@ -140,3 +140,6 @@ foreign key + union
 
 #sql day 30
 -practice store procedure 
+
+#sql day 31
+-Learn about trigger
