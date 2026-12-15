@@ -143,3 +143,6 @@ foreign key + union
 
 #sql day 31
 -Learn about trigger
+
+#sql day 32
+- practice trigger 
