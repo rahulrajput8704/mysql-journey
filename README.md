@@ -148,4 +148,7 @@ foreign key + union
 - practice trigger 
 
 #sql day 33
+- practice trigger
+
+#sql day 34
 - practice trigger 
